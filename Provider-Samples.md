@@ -1,0 +1,1 @@
+The ShareFile provider allows for the creation of scripts that work directly with files in your ShareFile account.
