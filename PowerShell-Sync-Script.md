@@ -8,7 +8,7 @@ To load the script into PowerShell use
                
 This example will take all of the items in the folder with ID fobb6e77-b3cd-4cdd-b407-029826641fa4 and pull them down into the local directory C:\tmp\CT recursively, and then it will delete the files in the cloud
 
-`SFPS -l "C:\tmp\CT" -sf "fobb6e77-b3cd-4cdd-b407-029826641fa4" -down -recursive -move`
+`SFPS -l "C:\tmp\CT" -sf "fobb6e77-b3cd-4cdd-b407-029826641fa4" -down -recursive`
  
 
 Options
