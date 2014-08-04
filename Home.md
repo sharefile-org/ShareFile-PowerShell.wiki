@@ -1,5 +1,11 @@
 # Welcome to the ShareFile PowerShell SDK wiki
 
-This wiki provides examples for using the PowerShell SDK. You can use the links in the sidebar to navigate the various pages available or use this list:
+This wiki provides examples for using the PowerShell SDK.
 
-* [Getting Started](https://github.com/citrix/ShareFile-PowerShell/wiki/Getting-Started)
+* [[Getting Started]]
+
+* [[Sample Scripts]]
+  * [[PowerShell SFCLI Sync Script|PowerShell-Sync-Script]]
+  * [[Find Disabled Users|https://github.com/citrix/ShareFile-PowerShell/blob/master/Samples/DisabledUsers.ps1]]
+  * [[Delete Users|https://github.com/citrix/ShareFile-PowerShell/blob/master/Samples/DeleteUsers.ps1]]
+  * [[Find Users by Company|https://github.com/citrix/ShareFile-PowerShell/blob/master/Samples/FindUsersByCompany.ps1]]
