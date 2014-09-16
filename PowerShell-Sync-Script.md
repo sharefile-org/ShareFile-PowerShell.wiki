@@ -1,6 +1,6 @@
 This script can be used to sync files up or down from the cloud.  There are a few options available when executing the script.
 
-You can view or download the script from this link (right-click and select Save As to download):
+You can view or download the script from this link (click on RAW to download):
 
 [[SF PowerShell Sync|https://github.com/citrix/ShareFile-PowerShell/blob/master/Samples/SFPSCLI.ps1]]
 
