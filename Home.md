@@ -3,7 +3,7 @@
 This wiki provides examples for using the PowerShell SDK.
 
 * [[Getting Started]]
-* [[PowerShell SFCLI Sync Script|PowerShell-Sync-Script]]
+
 
 * Sample Scripts
   * Find Disabled Users  [[View|https://github.com/citrix/ShareFile-PowerShell/blob/master/Samples/DisabledUsers.ps1]] / [[Download|https://github.com/citrix/ShareFile-PowerShell/raw/master/Samples/DisabledUsers.ps1]] - This script can be used to find all the disabled users in an account, and then it exports the users to a file. It can be modified to find all users with a specific attribute.
