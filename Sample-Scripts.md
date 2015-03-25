@@ -1,6 +1,7 @@
 #Sample Scripts
 * File upload/download
   * Upload Files  [[View|https://github.com/citrix/ShareFile-PowerShell/blob/master/Samples/UploadLocalFiles.ps1]] / [[Download|https://github.com/citrix/ShareFile-PowerShell/raw/master/Samples/UploadLocalFiles.ps1]] - This script uploads all files in a local folder (Documents) to the ShareFile account folder (My Files and Folders).
+  * Download Files  [[View|https://github.com/citrix/ShareFile-PowerShell/blob/master/Samples/DownloadFiles.ps1]] / [[Download|https://github.com/citrix/ShareFile-PowerShell/raw/master/Samples/DownloadFiles.ps1]] - This script downloads all files in your ShareFile home folder to a local folder (Documents).
 
 * User Provisioning
   * Create Users  [[View|https://github.com/citrix/ShareFile-PowerShell/blob/master/Samples/CreateUsers.ps1]] / [[Download|https://github.com/citrix/ShareFile-PowerShell/raw/master/Samples/CreateUsers.ps1]] - This script takes an exported list of contacts (in CSV format) and loads these contacts into your account as client users as well as the Shared Address Book.
