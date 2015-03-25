@@ -46,6 +46,4 @@ Copy files to/from ShareFile:
 
 >Note: You can also use del (Remove-Item), cd (Set-Location), and dir (Get-ChildItem) once the provider is created.
 
-###Additional Samples are available here:
-* Sync Script - https://github.com/citrix/ShareFile-PowerShell/wiki/PowerShell-Sync-Script
-* Additional Samples - https://github.com/citrix/ShareFile-PowerShell/wiki/Sample-Scripts
+Click [[Sample Scripts]] for links to some common scripting examples.
