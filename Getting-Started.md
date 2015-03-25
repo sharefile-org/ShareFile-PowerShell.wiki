@@ -47,4 +47,4 @@ Copy files to/from ShareFile:
 >Note: You can also use del (Remove-Item), cd (Set-Location), and dir (Get-ChildItem) once the provider is created.
 
 ###Sample Scripts
-Click [[Sample Scripts]] for links to some common scripting examples.
+[[Sample Scripts]] provides some common scripting examples that you can download and use in your environment.
