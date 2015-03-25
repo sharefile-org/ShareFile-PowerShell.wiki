@@ -5,7 +5,7 @@ This wiki provides examples for using the PowerShell SDK.
 <table>
     <tr>
         <td>
-            <a href="Getting-Started"><img src="https://github.com/citrix/ShareFile-PowerShell/blob/master/Samples/Images/GettingStarted.png"/></a>
+            <a href="Getting-Started"><img height="69" width="69" src="https://github.com/citrix/ShareFile-PowerShell/blob/master/Samples/Images/GettingStarted.png"/></a>
         </td>
         <td>
             <b>Getting Started</b><br>
