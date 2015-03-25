@@ -1,4 +1,4 @@
-# Welcome to the ShareFile PowerShell SDK wiki
+# ShareFile PowerShell SDK
 
 This wiki provides examples for using the PowerShell SDK.
 
