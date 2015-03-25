@@ -45,6 +45,3 @@ Copy files to/from ShareFile:
     Copy-SFItem C:\LocalFolder\* sf:/Folder
 
 >Note: You can also use del (Remove-Item), cd (Set-Location), and dir (Get-ChildItem) once the provider is created.
-
-###Sample Scripts
-[[Sample Scripts]] provides some common scripting examples that you can download and use in your environment.
