@@ -4,7 +4,7 @@ This wiki provides examples for using the PowerShell SDK.
 
 <table>
     <tr>
-        <td>
+        <td height="69" width="69">
             <a href="Getting-Started"><img src="https://github.com/citrix/ShareFile-PowerShell/blob/master/Samples/Images/GettingStarted.png"/></a>
         </td>
         <td>
