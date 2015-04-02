@@ -12,4 +12,7 @@
   * Find Disabled Users  [[View|https://github.com/citrix/ShareFile-PowerShell/blob/master/Samples/DisabledUsers.ps1]] / [[Download|https://github.com/citrix/ShareFile-PowerShell/raw/master/Samples/DisabledUsers.ps1]] - This script can be used to find all the disabled users in an account, and then it exports the users to a file. It can be modified to find all users with a specific attribute.
   * Find Users by Company [[View|https://github.com/citrix/ShareFile-PowerShell/blob/master/Samples/FindUsersByCompany.ps1]] / [[Download|https://github.com/citrix/ShareFile-PowerShell/raw/master/Samples/FindUsersByCompany.ps1]] - This script will return all users matching a passed in company name.
 
+* Archiving
+  * Archive Files [[View|https://github.com/citrix/ShareFile-PowerShell/blob/master/Samples/AutoArchiveFiles.ps1]] / [[Download|https://github.com/citrix/ShareFile-PowerShell/raw/master/Samples/AutoArchiveFiles.ps1]] - This script takes a specified parent folder and moves all files in it to a new sub-folder.
+
 Note: The download links above will link directly to the script, but you may need to right-click and select Save As to save it to your local drive.
