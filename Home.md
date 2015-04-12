@@ -23,6 +23,15 @@ This wiki provides examples for using the PowerShell SDK.
     </tr>
     <tr>
         <td>
+            <a href="Scheduling-Scripts"><img src="https://github.com/citrix/ShareFile-PowerShell/blob/master/Samples/Images/ScheduleScript.png"/></a>
+        </td>
+        <td>
+            <b>Scheduling Scripts</b><br>
+            Found a great script that you want to run automatically on a regular basis? Check here for ways to get that done.
+        </td>
+    </tr>
+    <tr>
+        <td>
             <a href="Syncing-Files"><img src="https://github.com/citrix/ShareFile-PowerShell/blob/master/Samples/Images/SyncingFiles.png"/></a>
         </td>
         <td>
