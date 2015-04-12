@@ -1,4 +1,4 @@
-# Scheduling Script
+# Scheduling Scripts
 If you want to schedule a PowerShell script to run as an automated task, you can set it up through Task Scheduler using 'powershell.exe' as the program and '-File "C:\Users\MyUser\Documents\script.ps1"' as the argument. You can also add a script to task scheduler from PowerShell directly which is sometimes more handy than filling in all the Task Scheduler options. This script will add a task to run a specified script daily at 2AM:
 
     $trigger = New-JobTrigger -Daily -At "2:00"
