@@ -27,7 +27,7 @@ This wiki provides examples for using the PowerShell SDK.
         </td>
         <td>
             <b>Scheduling Scripts</b><br>
-            Found a great script that you want to run automatically on a regular basis? Check here for ways to get that done.
+            Found a great script that you want to run automatically on a regular basis? Check here for more information on how to schedule scripts.
         </td>
     </tr>
     <tr>
