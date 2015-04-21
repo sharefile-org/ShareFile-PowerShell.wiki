@@ -1,28 +1,43 @@
 # Welcome to the ShareFile PowerShell SDK wiki
 
-This wiki provides examples for using the PowerShell SDK.
+## System Requirements
+#####Step 1: .NET Framework
+The PowerShell SDK requires <a href="http://msdn.microsoft.com/en-us/library/5a4x27ek(v=vs.110).aspx" target="_blank">.NET 4.5 or later</a>. This [Microsoft article](https://msdn.microsoft.com/en-us/library/hh925568%28v=vs.110%29.aspx) explains how to check which version you currently have installed or you can go to [this site](http://smallestdotnet.com/) that will detect what version you have automatically.
 
-###Register
-To use the snap-in with your scripts, you will need to load it into a session. The best way to do this and get all the built-in formatting would be this:
+#####Step 2: PowerShell version
+The PowerShell SDK requires <a href="http://social.technet.microsoft.com/wiki/contents/articles/21016.how-to-install-windows-powershell-4-0.aspx" target="_blank">PowerShell 4 or later</a>. You can check your current version by running the following command from within PowerShell (make sure the number under Major is > 4):
+
+    $PSVersionTable.PSVersion
+
+#####Step 3: Install PowerShell SDK
+Once you have the pre-requisites, you can install the ShareFile SDK from [here](https://github.com/citrix/ShareFile-PowerShell/releases).
+
+##Using ShareFile in PowerShell
+#####Step 1: Register
+To use the snap-in with your scripts, you will need to load it into a session. The best way to do this and get all the built-in formatting would be with this command:
 
     Add-PSSnapIn ShareFile
 
-###Authentication
-Authenticate to a session (and save for future use):
+#####Step 2: Authentication
+To login to your ShareFile account, you can use this command:
 
-    New-SfClient –Name "C:\Users\username\Documents\subdomain.sfps"
+    New-SfClient -Name "C:\Users\Username\Documents\MySubdomain.sfps"
 
 >Note: The name provided here will be used to save the oAuth token for this connection. If you don't want to specify a full path, the file will be automatically created in "C:\Windows\System32\WindowsPowerShell\v1.0" (assuming you have access.) Subsequent scripts can access this user session without requiring an interactive user login or putting a password in your script. You should protect this token file as if it were credentials, though it can be revoked in the ShareFile application independent of a password if there is ever a concern of inappropriate access.
 
-Load a saved session:
+>You can load this token file in scripts with a command like this:
 
-    $sfClient = Get-SfClient –Name "C:\Users\username\Documents\subdomain.sfps"
+    $sfClient = Get-SfClient –Name "C:\Users\Username\Documents\MySubdomain.sfps"
 
-
-###Calling the API
+#####Step 3: Calling the API
 Once you have a session, you can make calls to the API as follows:
 
     Send-SFRequest –Client $sfClient –Method GET –Entity Users
+
+or
+
+    Send-SFRequest –Client $sfClient –Method GET –Entity Items
+
 
 >Documentation for the ShareFile API entity model and more information is available here:
 https://developer.sharefile.com
