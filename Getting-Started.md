@@ -18,19 +18,19 @@ To use the snap-in with your scripts, you will need to load it into a session. T
 
     Add-PSSnapIn ShareFile
 
-#####Step 2: Authentication
+#####Step 2: Authenticate
 To login to your ShareFile account, you can use this command:
 
     New-SfClient -Name "C:\Users\Username\Documents\MySubdomain.sfps"
 
 >Note: The name provided here will be used to save the oAuth token for this connection. If you don't want to specify a full path, the file will be automatically created in "C:\Windows\System32\WindowsPowerShell\v1.0" (assuming you have access.) Subsequent scripts can access this user session without requiring an interactive user login or putting a password in your script. You should protect this token file as if it were credentials, though it can be revoked in the ShareFile application independent of a password if there is ever a concern of inappropriate access.
 
->You can load this token file in scripts with a command like this:
+>You can load this token file in scripts with a command like this (saving the session into a variable called $sfClient for use in other calls):
 
     $sfClient = Get-SfClient –Name "C:\Users\Username\Documents\MySubdomain.sfps"
 
-#####Step 3: Calling the API
-Once you have a session, you can make calls to the API as follows:
+#####Step 3: Call the API
+Once you have an authenticated session, you can make calls to the API as follows:
 
     Send-SFRequest –Client $sfClient –Method GET –Entity Users
 
@@ -39,11 +39,16 @@ or
     Send-SFRequest –Client $sfClient –Method GET –Entity Items
 
 
->Documentation for the ShareFile API entity model and more information is available here:
-https://developer.sharefile.com
+That is all you need to get started with accessing ShareFile via Powershell. Documentation for the ShareFile API entity model is available here:
+https://api.sharefile.com
+
+---
+
+##OData
+ShareFile leverages a standards-based protocol called OData for accessing objects. You can learn more about OData [here](http://www.odata.org/) and there is a page on details specific to ShareFile [here](http://api.sharefile.com/rest/index/odata.aspx). Using the [OData System Query Options](http://www.odata.org/documentation/odata-version-2-0/uri-conventions#SystemQueryOptions), you can get fine-grained control over the data returned to you. Here are some examples:
 
 
-###Using as a provider
+##Provider Integration
 This snap-in also includes a provider that will allow you to access ShareFile content from within your scripts. This is useful for scripting out sync tasks that need to run unattended or to sync specific folders or in specific ways (like unidirectional sync or to access network shares.)
 
 Create the provider:
