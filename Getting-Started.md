@@ -47,45 +47,61 @@ https://api.sharefile.com
 ##OData
 ShareFile leverages a standards-based protocol called OData for accessing objects. You can learn more about OData [here](http://www.odata.org/) and there is a page on details specific to ShareFile [here](http://api.sharefile.com/rest/index/odata.aspx). Using the [OData System Query Options](http://www.odata.org/documentation/odata-version-2-0/uri-conventions#SystemQueryOptions), you can get fine-grained control over the data returned to you. Here are some examples:
 
-    $expand - This command retrieves related entities in addition to the entity requested. A good example of this
-    can be seen when working with Groups. This call retrieves all the distribution groups:
+    $expand - This command retrieves related entities in addition to the entity
+    requested. A good example of this can be seen when working with Groups. This
+    call retrieves all the distribution groups:
     Send-SfRequest -Client $sfClient -Entity Groups
 
-    but what if you want to know who the owner is? That data is not retrieved by default, so you have to request it:
+    but what if you want to know who the owner is? That data is not retrieved by
+    default, so you have to request it:
     Send-SfRequest -Client $sfClient -Entity Groups -Expand Owner
 
-    now when you are looking at your results, you will see the Owner details filled in as well. Here is an example
-    of printing out the group name and owner for all groups:
+    now when you are looking at your results, you will see the Owner details
+    filled in as well. Here is an example of printing out the group name and
+    owner for all groups:
     $groups = Send-SfRequest -Client $sfClient -Entity Groups -Expand Owner
     foreach ($group in $groups) {
         Write-Host ("Group: {0}  Owner: {1}" -f $group.Name, $group.Owner.FullName)
     }
 
 
-    $Navigation - This parameter retrieves a related entity. Unlike expand, sometimes you only want to retrieve
-    the related entity and don't need the primary details at all. A good example of using this is with navigating
-    your folder structure. While this command retrieves the root of your home folder:
+    $Navigation - This parameter retrieves a related entity. Unlike $expand,
+    sometimes you only want to retrieve the related entity and don't need the
+    primary details at all. A good example of using this is with navigating
+    your folder structure. This command retrieves the root of your home folder:
     Send-SfRequest -Client $sfClient -Entity Items
 
-    this command will retrieve the list of child items in your home folder:
+    while this will retrieve the list of child items in your home folder:
     Send-SfRequest -Client $sfClient -Entity Items -Navigation Children
 
 
-    $select - Sometimes you don't need all the data returned by an API call and for performance reasons would
-    like to limit the amount of data that is returned. This parameter lets you specify exactly what data you are
-    interested in. For example, this will only return the ID for the items in your home folder:
+    $select - Sometimes you don't need all the data returned by an API call
+    and for performance reasons would like to limit the amount of data that
+    is returned. This parameter lets you specify exactly what data you are
+    interested in. For example, this will only return the ID for the items
+    in your home folder:
     Send-SfRequest -Client $sfClient -Entity Items -Navigation Children -Select Id
 
 
-    $top - This parameter allows you to retrieve a subset of results and is useful when you want to list items
-    in batches (i.e. showing a page of users or files.) This command isn't directly integrated but you can still
-    call it with -Parameters. Here is an example of retrieving the first 10 items in your Home Folder.
+    $filter - Sometimes you want to filter the results on the server before
+    they are sent to your client. An example of this might be extending the
+    command from above that retrieves all items in your home folder so that
+    it only retrieves the folders in your home folder:
+    
+
+
+    $top - This parameter allows you to retrieve a subset of results and is
+    useful when you want to list items in batches (i.e. showing a page of users
+    or files.) This command isn't directly integrated but you can still call
+    it with -Parameters. Here is an example of retrieving the first 10 items
+    in your Home Folder.
     Send-SfRequest -Client $sfClient -Entity Items -Navigation Children -Parameters @{'$top' = '10'}
 
 
-    $skip - This parameter works together with $top to navigate through a large result. While $top determines how
-    many to retrieve, $skip determines where in the list to start. This example would grab the next 10 items from
-    your home folder. 
+    $skip - This parameter works together with $top to navigate through a large
+    result. While $top determines how many to retrieve, $skip determines where
+    in the list to start. This example would grab the next 10 items from your
+    home folder. 
     Send-SfRequest -Client $sfClient -Entity Items -Navigation Children -Parameters @{'$top' = '10'; '$skip' = '10'}
 
 ##Provider Integration
