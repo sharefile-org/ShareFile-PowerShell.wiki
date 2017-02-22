@@ -15,4 +15,7 @@
 * Archiving
   * Archive Files [[View|https://github.com/citrix/ShareFile-PowerShell/blob/master/Samples/AutoArchiveFiles.ps1]] / [[Download|https://github.com/citrix/ShareFile-PowerShell/raw/master/Samples/AutoArchiveFiles.ps1]] - This script takes a specified parent folder and moves all files in it to a new sub-folder.
 
+* Connectors
+  * Installation Script [[View|https://github.com/citrix/ShareFile-PowerShell/blob/master/Samples/ShareFile%20Prerequisite%20Checker%2BInstaller.ps1]] / [[Download|https://github.com/citrix/ShareFile-PowerShell/raw/master/Samples/ShareFile%20Prerequisite%20Checker%2BInstaller.ps1]] - This script assists with checking prerequisites and setting up connectors for on-prem environments.
+
 Note: The download links above will link directly to the script, but you may need to right-click and select Save As to save it to your local drive.
