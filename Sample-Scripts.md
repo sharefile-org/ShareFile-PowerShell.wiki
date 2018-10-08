@@ -1,4 +1,4 @@
-#Sample Scripts
+# Sample Scripts
 * File upload/download
   * Upload Files  [[View|https://github.com/citrix/ShareFile-PowerShell/blob/master/Samples/UploadLocalFiles.ps1]] / [[Download|https://github.com/citrix/ShareFile-PowerShell/raw/master/Samples/UploadLocalFiles.ps1]] - This script uploads all files in a local folder (Documents) to the ShareFile account folder (My Files and Folders).
   * Download Files  [[View|https://github.com/citrix/ShareFile-PowerShell/blob/master/Samples/DownloadFiles.ps1]] / [[Download|https://github.com/citrix/ShareFile-PowerShell/raw/master/Samples/DownloadFiles.ps1]] - This script downloads all files in your ShareFile home folder to a local folder (Documents).
