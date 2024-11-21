@@ -2,15 +2,18 @@
 
 ## System Requirements
 ##### Step 1: .NET Framework
-The PowerShell SDK requires <a href="http://msdn.microsoft.com/en-us/library/5a4x27ek(v=vs.110).aspx" target="_blank">.NET 4.5 or later</a>. This [Microsoft article](https://msdn.microsoft.com/en-us/library/hh925568%28v=vs.110%29.aspx) explains how to check which version you currently have installed or you can go to [this site](http://smallestdotnet.com/) that will detect what version you have automatically.
+The PowerShell SDK requires [.NET 4.8 or later](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net48). This [Microsoft article](https://msdn.microsoft.com/en-us/library/hh925568%28v=vs.110%29.aspx) explains how to check which version you currently have installed or you can go to [this site](http://smallestdotnet.com/) that will detect what version you have automatically.
 
 ##### Step 2: PowerShell version
-The PowerShell SDK requires <a href="http://social.technet.microsoft.com/wiki/contents/articles/21016.how-to-install-windows-powershell-4-0.aspx" target="_blank">PowerShell 4 or later</a>. You can check your current version by running the following command from within PowerShell (make sure the number under Major is > 4):
+The PowerShell SDK requires [PowerShell 4 or later](https://learn.microsoft.com/en-us/archive/technet-wiki/21016.how-to-install-windows-powershell-4-0). You can check your current version by running the following command from within PowerShell (make sure the number under Major is > 4):
 
     $PSVersionTable.PSVersion
 
-##### Step 3: Install PowerShell SDK
-Once you have the pre-requisites, you can install the ShareFile SDK from [here](https://github.com/citrix/ShareFile-PowerShell/releases).
+##### Step 3: WebView2 runtime
+The WebView2 runtime is required for the authentication popup window to work properly when initially logging into your ShareFile account via the PowerShell SDK. The runtime can be installed from [here](https://developer.microsoft.com/en-us/microsoft-edge/webview2/?form=MA13LH).
+
+##### Step 4: Install PowerShell SDK
+Once you have the pre-requisites, you can install the ShareFile SDK from [here](https://github.com/sharefile-org/ShareFile-PowerShell/releases).
 
 ## Using ShareFile in PowerShell
 ##### Step 1: Register
@@ -39,13 +42,12 @@ or
     Send-SFRequest –Client $sfClient –Method GET –Entity Items
 
 
-That is all you need to get started with accessing ShareFile via Powershell. Documentation for the ShareFile API entity model is available here:
-https://api.sharefile.com
+That is all you need to get started with accessing ShareFile via PowerShell. Documentation for the ShareFile API entity model is available [here](https://api.sharefile.com)
 
 ---
 
 ## OData
-ShareFile leverages a standards-based protocol called OData for accessing objects. You can learn more about OData [here](http://www.odata.org/) and there is a page on details specific to ShareFile [here](http://api.sharefile.com/rest/index/odata.aspx). Using the [OData System Query Options](http://www.odata.org/documentation/odata-version-2-0/uri-conventions#SystemQueryOptions), you can get fine-grained control over the data returned to you. Here are some examples:
+ShareFile leverages a standards-based protocol called OData for accessing objects. You can learn more about OData [here](https://www.odata.org/) and there is a page on details specific to ShareFile [here](https://api.sharefile.com/gettingstarted/odata). Using the [OData System Query Options](https://www.odata.org/documentation/odata-version-2-0/uri-conventions/#SystemQueryOptions), you can get fine-grained control over the data returned to you. Here are some examples:
 
 **$expand** - This command retrieves related entities in addition to the entity requested. A good example of this can be seen when working with Groups. This call retrieves all the distribution groups:
 
